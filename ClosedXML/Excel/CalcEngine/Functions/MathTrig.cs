@@ -1131,7 +1131,7 @@ namespace ClosedXML.Excel.CalcEngine
 
         private static ScalarValue Trunc(CalcContext ctx, double number, double digits)
         {
-            var scaling = Math.Pow(10, digits);
+            var scaling = Math.Pow(10, Math.Truncate(digits));
             return Math.Truncate(number * scaling) / scaling;
         }
 
